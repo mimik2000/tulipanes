@@ -1,0 +1,29 @@
+---
+// src/pages/index.astro
+import HomePage from '../components/HomePage';
+---
+
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Betsabé</title>
+  <style>
+    /* Reseteo básico para asegurar que no haya bordes blancos */
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #1a1a1a; /* Fondo oscuro por si acaso */
+      font-family: 'Georgia', serif;
+    }
+  </style>
+</head>
+<body>
+  <!-- Cargamos el componente de React en el cliente -->
+  <HomePage client:load />
+</body>
+</html>
