@@ -481,7 +481,7 @@ export default function HomePage() {
             justifyContent: 'center',
             gap: '15px'
           }}>
-            Betsabé <span style={{ fontSize: '0.8em', color: '#ef4444', animation: 'none' }}>❤️</span>
+            ?<span style={{ fontSize: '0.8em', color: '#ef4444', animation: 'none' }}>❤️</span>
           </h1>
 
           <button className="btn-pulsar-custom" style={{ fontSize: isMobile ? '1.4rem' : '1.8rem', padding: isMobile ? '12px 40px' : '15px 50px' }}>
